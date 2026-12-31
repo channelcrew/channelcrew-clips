@@ -1,0 +1,64 @@
+# One entry per game. "checked" says how we know the rules; "unread" means we could not read the
+# publisher's page, so users must read it themselves. Never fill a gap from memory.
+gta6:
+  name: GTA VI
+  publisher: Rockstar Games
+  policy: https://support.rockstargames.com/articles/7bNaeoMFTV0iUDGhStTXvz/policy-on-posting-copyrighted-rockstar-games-material
+  checked: "31 December 2026, from search extracts of the official page"
+  money: "Rockstar's policy covers NON-COMMERCIAL use, which it describes as not making money through the footage. Ads and paid campaigns may fall outside it."
+  rules:
+    - No endings, big story reveals, or edited collections of cutscenes or plot dialogue.
+    - No cutscenes on their own. They are tolerated inside a longer, narrated playthrough.
+    - No leaked or pre-release footage.
+    - No in-game TV shows or performances on their own.
+    - Nothing that promotes cheating online.
+    - Turn licensed music off in the game's settings before recording, to avoid music claims.
+    - Rockstar can have any video taken down at any time.
+  spoilers: [ending, endings, final mission, last mission, epilogue, post credits, cutscene, leaked, leak]
+  hashtags: [GTA6, GTAVI, Gaming]
+valorant:
+  name: Valorant
+  publisher: Riot Games
+  policy: https://www.riotgames.com/en/legal
+  checked: "31 December 2026, on the official page (general Riot policy; it does not name Valorant)"
+  money: "Individual players may earn from suitable ads. Paywalls and commercial projects need a written licence. Paid clipping campaigns are not mentioned."
+  rules:
+    - Do not just repost, or lightly comment on, esports matches or other players' videos.
+    - Do not use Riot's logos or trademarks in the video.
+    - The notice below must be shown. It is added to your description.
+  notice: "This video was created under Riot Games' \"Legal Jibber Jabber\" policy using assets owned by Riot Games. Riot Games does not endorse or sponsor this project."
+  spoilers: []
+  hashtags: [Valorant, ValorantClips, Gaming]
+minecraft:
+  name: Minecraft
+  publisher: Mojang / Microsoft
+  policy: https://www.minecraft.net/en-us/usage-guidelines
+  checked: "31 December 2026, from search extracts of the official page, which may be out of date"
+  money: "Ad income is allowed if the video is free to watch and you add enough of your own, such as commentary. Companies may not use Minecraft to promote unrelated products."
+  rules:
+    - Add your own commentary or other original work.
+    - Keep sponsor messages outside the game footage and suitable for children.
+    - The notice below must be shown. It is added to your description.
+  notice: "NOT AN OFFICIAL MINECRAFT VIDEO. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT."
+  spoilers: []
+  hashtags: [Minecraft, MinecraftClips, Gaming]
+fortnite:
+  name: Fortnite
+  publisher: Epic Games
+  policy: https://legal.epicgames.com/epicgames/fan-art-policy
+  checked: "31 December 2026, from search extracts of the official page, which may be out of date"
+  money: "Fan content must not be commercial, except that individual fans may earn from ads on web videos such as YouTube. Paid clipping campaigns are not mentioned."
+  rules:
+    - Follow the rest of Epic's Fan Content Policy. Read it for required notices.
+  spoilers: []
+  hashtags: [Fortnite, FortniteClips, Gaming]
+bgmi:
+  name: BGMI
+  publisher: Krafton
+  policy: https://terms.krafton.com/en/content_creation_guideline/bgmi
+  checked: unread
+  money: "Unknown. We could not read this page."
+  rules:
+    - Read the publisher's page yourself before you accept.
+  spoilers: []
+  hashtags: [BGMI, BGMIClips, Gaming]
