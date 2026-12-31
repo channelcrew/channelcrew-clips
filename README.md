@@ -18,6 +18,8 @@ Start here: [set it up](docs/setup.md), then [make your first clip](docs/daily-u
 
 It does **not** download videos. You start with a file: your own recording, or one the creator or campaign gave you.
 
+**Keys:** making clips needs none. Posting Reels uses your own free Meta app: [step-by-step guide](https://github.com/channelcrew/channelcrew-core/blob/main/docs/keys/instagram.md). [All keys, for every project](https://github.com/channelcrew/channelcrew-core/blob/main/docs/keys/README.md).
+
 ## Commands
 
 | Command | What it does |
